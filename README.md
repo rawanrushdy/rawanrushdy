@@ -1,4 +1,4 @@
-# Hi, I'm Rawan Rushdy
+# Hi, I'm Rawan 
 
 Senior Computer Science student at the Faculty of Computers and Artificial Intelligence, Cairo University, specializing in Information Systems.
 
